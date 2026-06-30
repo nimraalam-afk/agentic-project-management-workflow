@@ -1,0 +1,5 @@
+(base) nimra@Nimras-MacBook phase_1 % python direct_prompt_agent.py 
+
+Prompt: What is the Capital of France?
+The capital of France is Paris.
+This answer comes from the model's general knowledge, not from any external knowledge source.

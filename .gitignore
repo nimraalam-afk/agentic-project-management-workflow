@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+
+.DS_Store
+.vscode/
+.idea/
+
+chunks-*.csv
+embeddings-*.csv

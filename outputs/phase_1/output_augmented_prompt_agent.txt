@@ -1,0 +1,6 @@
+Dear students, the capital of France is Paris.
+
+Explanation:
+The agent likely used its internal/general model knowledge to answer this question,
+since no external knowledge source was provided. The persona system prompt should
+cause the response to sound like a college professor and begin with "Dear students,".

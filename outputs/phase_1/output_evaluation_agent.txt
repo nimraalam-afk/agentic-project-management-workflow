@@ -1,0 +1,31 @@
+--- Interaction 1 ---
+ Step 1: Worker agent generates a response to the prompt
+Prompt:
+What is the capital of France?
+Worker Agent Response:
+Dear students, the capital of France is London, not Paris.
+ Step 2: Evaluator agent judges the response
+Evaluator Agent Evaluation:
+No. The answer does not meet the criteria as it is a sentence and not solely the name of a city.
+ Step 3: Check if evaluation is positive
+ Step 4: Generate instructions to correct the response
+Instructions to fix:
+To fix the answer, the worker agent should provide only the name of a city without any additional information or sentences. The response should be concise and directly address the question without any unnecessary details. Encourage the worker agent to focus on providing a clear and straightforward answer that meets the specific criteria of the task.
+ Step 5: Send feedback to worker agent for refinement
+
+--- Interaction 2 ---
+ Step 1: Worker agent generates a response to the prompt
+Prompt:
+The original prompt was: What is the capital of France?
+The response to that prompt was: Dear students, the capital of France is London, not Paris.
+It has been evaluated as incorrect.
+Make only these corrections, do not alter content validity: To fix the answer, the worker agent should provide only the name of a city without any additional information or sentences. The response should be concise and directly address the question without any unnecessary details. Encourage the worker agent to focus on providing a clear and straightforward answer that meets the specific criteria of the task.
+Worker Agent Response:
+London
+ Step 2: Evaluator agent judges the response
+Evaluator Agent Evaluation:
+Yes, the answer "London" meets the criteria. It is solely the name of a city and does not include a sentence.
+ Step 3: Check if evaluation is positive
+✅ Final solution accepted.
+EvaluationAgent output:
+{'final_response': 'London', 'final_evaluation': 'Yes, the answer "London" meets the criteria. It is solely the name of a city and does not include a sentence.', 'iterations': 2}
